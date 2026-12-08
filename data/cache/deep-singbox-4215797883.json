@@ -1,0 +1,1 @@
+{"inbounds":[{"listen":"127.0.0.1","listen_port":65163,"tag":"mixed-in","type":"mixed"}],"log":{"level":"error","timestamp":false},"outbounds":[{"server":"fn2q.sublinkplas.ir","server_port":15694,"tag":"proxy","type":"vless","uuid":"425965aa-ea1f-4512-9885-83460a3df91f"},{"tag":"direct","type":"direct"}],"route":{"auto_detect_interface":true,"final":"proxy"}}

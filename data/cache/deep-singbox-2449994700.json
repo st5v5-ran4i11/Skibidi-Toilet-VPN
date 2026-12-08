@@ -1,0 +1,1 @@
+{"inbounds":[{"listen":"127.0.0.1","listen_port":58452,"tag":"mixed-in","type":"mixed"}],"log":{"level":"error","timestamp":false},"outbounds":[{"method":"chacha20-ietf-poly1305","password":"ZoZtfPOyVvmKARUN","server":"140.82.63.79","server_port":8388,"tag":"proxy","type":"shadowsocks"},{"tag":"direct","type":"direct"}],"route":{"auto_detect_interface":true,"final":"proxy"}}

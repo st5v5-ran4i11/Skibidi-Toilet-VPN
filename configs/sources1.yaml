@@ -1,0 +1,440 @@
+sources:
+  
+- name:: test_source_1
+  type: url
+  url: https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/BLACK_VLESS_RUS.txt
+  enabled: true
+  protocol: auto
+  
+- name:: test_source_2
+  type: url
+  url: https://raw.githubusercontent.com/cbusifabcap/daily_free_vpn/refs/heads/main/Z.txt
+  enabled: true
+  protocol: auto
+  
+- name:: test_source_3
+  type: url
+  url: https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/BLACK_SS%2BAll_RUS.txt
+  enabled: true
+  protocol: auto
+  
+- name:: test_source_5
+  type: url
+  url: https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/WHITE-CIDR-RU-all.txt
+  enabled: true
+  protocol: auto
+  
+- name:: test_source_6
+  type: url
+  url: https://raw.githubusercontent.com/Mr-Meshky/vify/refs/heads/main/configs/all.txt
+  enabled: true
+  protocol: auto
+  
+- name:: test_source_7
+  type: url
+  url: https://raw.githubusercontent.com/wuqb2i4f/xray-config-toolkit/refs/heads/main/output/base64/mix-uri
+  enabled: true
+  protocol: auto
+  
+- name:: test_source_8
+  type: url
+  url: https://raw.githubusercontent.com/Argh94/Proxy-List/refs/heads/main/All_Config.txt
+  enabled: true
+  protocol: auto
+  
+- name:: test_source_9
+  type: url
+  url: https://raw.githubusercontent.com/MhdiTaheri/V2rayCollector/refs/heads/main/sub/mix
+  enabled: true
+  protocol: auto
+  
+- name:: test_source_10
+  type: url
+  url: https://raw.githubusercontent.com/free18/v2ray/refs/heads/main/v.txt
+  enabled: true
+  protocol: auto
+
+  
+- name:: test_source_23
+  type: url
+  url: https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/refs/heads/main/category/vmess.txt
+  enabled: true
+  protocol: auto
+  
+- name:: test_source_24
+  type: url
+  url: https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/refs/heads/main/category/ws.txt
+  enabled: true
+  protocol: auto
+  
+- name:: test_source_25
+  type: url
+  url: https://raw.githubusercontent.com/ShatakVPN/ConfigForge-V2Ray/refs/heads/main/configs/all.txt
+  enabled: true
+  protocol: auto
+  
+- name:: test_source_26
+  type: url
+  url: https://raw.githubusercontent.com/Epodonios/v2ray-configs/refs/heads/main/All_Configs_Sub.txt
+  enabled: true
+  protocol: auto
+  
+- name:: test_source_27
+  type: url
+  url: https://raw.githubusercontent.com/roosterkid/openproxylist/refs/heads/main/V2RAY_RAW.txt
+  enabled: true
+  protocol: auto
+  
+- name:: test_source_28
+  type: url
+  url: https://raw.githubusercontent.com/miladtahanian/V2RayCFGDumper/refs/heads/main/sub.txt
+  enabled: true
+  protocol: auto
+  
+- name:: test_source_29
+  type: url
+  url: https://raw.githubusercontent.com/acymz/AutoVPN/refs/heads/main/data/V2.txt
+  enabled: true
+  protocol: auto
+  
+- name:: test_source_31
+  type: url
+  url: https://raw.githubusercontent.com/V2RayRoot/V2RayConfig/refs/heads/main/Config/shadowsocks.txt
+  enabled: true
+  protocol: auto
+  
+- name:: test_source_32
+  type: url
+  url: https://raw.githubusercontent.com/V2RayRoot/V2RayConfig/refs/heads/main/Config/trojan.txt
+  enabled: true
+  protocol: auto
+  
+- name:: test_source_33
+  type: url
+  url: https://raw.githubusercontent.com/V2RayRoot/V2RayConfig/refs/heads/main/Config/vless.txt
+  enabled: true
+  protocol: auto
+  
+- name:: test_source_34
+  type: url
+  url: https://raw.githubusercontent.com/V2RayRoot/V2RayConfig/refs/heads/main/Config/vmess.txt
+  enabled: true
+  protocol: auto
+  
+- name:: test_source_35
+  type: url
+  url: https://raw.githubusercontent.com/kort0881/vpn-vless-configs-russia/refs/heads/main/output/vless.txt
+  enabled: true
+  protocol: auto
+  
+- name:: test_source_37
+  type: url
+  url: https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/refs/heads/main/subscriptions/mix-normal.txt
+  enabled: true
+  protocol: auto
+  
+- name:: test_source_38
+  type: url
+  url: https://raw.githubusercontent.com/anonymouskeys/Free-configs-/refs/heads/main/output/all.txt
+  enabled: true
+  protocol: auto
+  
+  
+- name:: test_source_40
+  type: url
+  url: https://raw.githubusercontent.com/wlunlocker/vpn-configs/refs/heads/main/blacklist_all.txt
+  enabled: true
+  protocol: auto
+  
+- name:: test_source_41
+  type: url
+  url: https://raw.githubusercontent.com/wlunlocker/vpn-configs/refs/heads/main/whitelist_all.txt
+  enabled: true
+  protocol: auto
+  
+- name:: test_source_58
+  type: url
+  url: https://raw.githubusercontent.com/mmaksim9191/my-vpn-configs/refs/heads/main/configs/mobile-whitelist-1.txt
+  enabled: true
+  protocol: auto
+  
+- name:: test_source_59
+  type: url
+  url: https://raw.githubusercontent.com/Firmfox/Proxify/refs/heads/main/v2ray_configs/separated_by_protocol/mixed.txt
+  enabled: true
+  protocol: auto
+  
+- name:: test_source_60
+  type: url
+  url: https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/refs/heads/main/subscriptions/v2ray/all_sub.txt
+  enabled: true
+  protocol: auto
+  
+- name:: test_source_61
+  type: url
+  url: https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/refs/heads/main/all/configs.txt
+  enabled: true
+  protocol: auto
+  
+- name:: test_source_62
+  type: url
+  url: https://raw.githubusercontent.com/myominn062-svg/mk-studio-vpn-service/refs/heads/main/subscription.txt
+  enabled: true
+  protocol: auto
+  
+- name:: test_source_63
+  type: url
+  url: https://raw.githubusercontent.com/slxkware/Vless-list/refs/heads/main/White%20Vless.txt
+  enabled: true
+  protocol: auto
+  
+- name:: test_source_64
+  type: url
+  url: https://raw.githubusercontent.com/slxkware/Vless-list/refs/heads/main/Black%20Vless.txt
+  enabled: true
+  protocol: auto
+  
+- name:: test_source_67
+  type: url
+  url: https://raw.githubusercontent.com/crackbest/V2ray-Config/refs/heads/main/config.txt
+  enabled: true
+  protocol: auto
+  
+- name:: test_source_69
+  type: url
+  url: https://raw.githubusercontent.com/vsvavan2/vpn-config-rkn/refs/heads/main/output/all_working_keys.txt
+  enabled: true
+  protocol: auto
+  
+- name:: test_source_72
+  type: url
+  url: https://raw.githubusercontent.com/barry-far/V2ray-Config/refs/heads/main/All_Configs_Sub.txt
+  enabled: true
+  protocol: auto
+  
+- name:: test_source_74
+  type: url
+  url: https://raw.githubusercontent.com/AndrewImm-OP/vpn-configs/refs/heads/main/live_merged.txt
+  enabled: true
+  protocol: auto
+  
+- name:: test_source_76
+  type: url
+  url: https://raw.githubusercontent.com/Delta-Kronecker/V2ray-Config/refs/heads/main/config/all_configs.txt
+  enabled: true
+  protocol: auto
+  
+- name:: test_source_79
+  type: url
+  url: https://raw.githubusercontent.com/Argh73/VpnConfigCollector/refs/heads/main/All_Configs_Sorted.txt
+  enabled: true
+  protocol: auto
+  
+- name:: test_source_81
+  type: url
+  url: https://raw.githubusercontent.com/Arianlavi/RebeldevConfig/refs/heads/main/RebelLink/all_subscriptions.txt
+  enabled: true
+  protocol: auto
+  
+- name:: test_source_82
+  type: url
+  url: https://raw.githubusercontent.com/cybershieldvpn/my-vpn-configs/refs/heads/main/configs/proxy_configs.txt
+  enabled: true
+  protocol: auto
+  
+- name:: test_source_83
+  type: url
+  url: https://raw.githubusercontent.com/Baarcuda/vpn-configs/refs/heads/master/top100.txt
+  enabled: true
+  protocol: auto
+  
+- name:: test_source_84
+  type: url
+  url: https://raw.githubusercontent.com/RKPchannel/RKP_bypass_configs/refs/heads/main/whitelist.txt
+  enabled: true
+  protocol: auto
+  
+- name:: test_source_85
+  type: url
+  url: https://raw.githubusercontent.com/andfriden/vpn-working-configs/refs/heads/main/all-working.txt
+  enabled: true
+  protocol: auto
+  
+- name:: test_source_89
+  type: url
+  url: https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/refs/heads/main/category/tcp.txt
+  enabled: true
+  protocol: auto
+  
+- name:: test_source_94
+  type: url
+  url: https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/refs/heads/main/category/Unknown.txt
+  enabled: true
+  protocol: auto
+  
+- name:: test_source_95
+  type: url
+  url: https://raw.githubusercontent.com/R3ZARAHIMI/tg-v2ray-configs-every2h/refs/heads/main/conf-week.txt
+  enabled: true
+  protocol: auto
+  
+- name:: test_source_96
+  type: url
+  url: https://raw.githubusercontent.com/Maskkost93/kizyak-vpn-4.0/refs/heads/main/kizyaktestru.txt
+  enabled: true
+  protocol: auto
+  
+- name:: test_source_97
+  type: url
+  url: https://raw.githubusercontent.com/Maskkost93/kizyak-vpn-4.0/refs/heads/main/kizyakbeta6.txt
+  enabled: true
+  protocol: auto
+  
+- name:: test_source_98
+  type: url
+  url: https://raw.githubusercontent.com/Maskkost93/kizyak-vpn-4.0/refs/heads/main/kizyakbeta6BL.txt
+  enabled: true
+  protocol: auto
+  
+- name:: test_source_99
+  type: url
+  url: https://raw.githubusercontent.com/Maskkost93/kizyak-vpn-4.0/refs/heads/main/kizyakbeta7.txt
+  enabled: true
+  protocol: auto
+  
+- name:: test_source_100
+  type: url
+  url: https://raw.githubusercontent.com/Maskkost93/kizyak-vpn-4.0/refs/heads/main/kizyakbeta8.txt
+  enabled: true
+  protocol: auto
+  
+- name:: test_source_101
+  type: url
+  url: https://raw.githubusercontent.com/peasoft/NoMoreWalls/refs/heads/master/list.txt
+  enabled: true
+  protocol: auto
+  
+- name:: test_source_103
+  type: url
+  url: https://raw.githubusercontent.com/whoahaow/rjsxrd/refs/heads/main/githubmirror/bypass/raw/bypass-all-raw.txt
+  enabled: true
+  protocol: auto
+
+
+  
+- name:: rezflare_tested_configs
+  type: url
+  url: https://raw.githubusercontent.com/RezFlare/Main-Collector/refs/heads/main/tested/config_test.txt
+  enabled: true
+  protocol: auto
+
+  
+- name:: inker_all_ru
+  type: url
+  url: https://raw.githubusercontent.com/3inker/v2ray-subscription/refs/heads/main/subs/all_ru.txt
+  enabled: true
+  protocol: auto
+  
+- name:: inker_all_not_ru
+  type: url
+  url: https://raw.githubusercontent.com/3inker/v2ray-subscription/refs/heads/main/subs/all_not_ru.txt
+  enabled: true
+  protocol: auto
+  
+
+- name:: kort0881_verified
+  type: url
+  url: https://raw.githubusercontent.com/kort0881/proxy-auto-checker/refs/heads/main/checked/latest/verified.txt
+  enabled: true
+  protocol: auto
+  
+- name:: liketolivefree_sub
+  type: url
+  url: https://raw.githubusercontent.com/liketolivefree/kobabi/refs/heads/main/sub.txt
+  enabled: true
+  protocol: auto
+  
+- name:: twj0_subseek_github
+  type: url
+  url: https://raw.githubusercontent.com/twj0/subseek/refs/heads/master/data/sub_github.txt
+  enabled: true
+  protocol: auto
+  
+
+  
+- name:: gsmhai_v2ray_sub
+  type: url
+  url: https://raw.githubusercontent.com/gsmhai/my-updater/refs/heads/main/v2ray_sub.txt
+  enabled: true
+  protocol: auto
+
+
+
+- name: iboxz
+  type: url 
+  url: https://raw.githubusercontent.com/iboxz/free-v2ray-collector/refs/heads/main/main/mix.txt
+  enabled: true
+  protocol: auto
+  
+- name: T3stAcc
+  type: url
+  url: https://raw.githubusercontent.com/T3stAcc/V2Ray/refs/heads/main/All_Configs_Sub.txt
+  enabled: true
+  protocol: auto
+   
+- name: ZendanTeam
+  type: url
+  url: https://raw.githubusercontent.com/ZendanTeam/SS44-sub/refs/heads/main/SS44.txt
+  enabled: true
+  protocol: auto
+  
+
+  
+- name: jafarm83
+  type: url
+  url: https://raw.githubusercontent.com/jafarm83/ConfigV2Ray/refs/heads/main/jafar.txt
+  enabled: true
+  protocol: auto
+  
+- name: F0rc3Run-ss
+  type: url
+  url: https://raw.githubusercontent.com/F0rc3Run/F0rc3Run/refs/heads/main/splitted-by-protocol/shadowsocks.txt
+  enabled: true
+  protocol: auto
+  
+- name: F0rc3Run-tr
+  type: url
+  url: https://raw.githubusercontent.com/F0rc3Run/F0rc3Run/refs/heads/main/splitted-by-protocol/trojan.txt
+  enabled: true
+  protocol: auto
+  
+- name: F0rc3Run-vl
+  type: url
+  url: https://raw.githubusercontent.com/F0rc3Run/F0rc3Run/refs/heads/main/splitted-by-protocol/vless.txt
+  enabled: true
+  protocol: auto
+  
+- name: F0rc3Run-vm
+  type: url
+  url: https://raw.githubusercontent.com/F0rc3Run/F0rc3Run/refs/heads/main/splitted-by-protocol/vmess.txt
+  enabled: true
+  protocol: auto
+  
+- name: whoahaow
+  type: url
+  url: https://raw.githubusercontent.com/whoahaow/rjsxrd/refs/heads/main/githubmirror/bypass/raw/bypass-all-raw.txt
+  enabled: true
+  protocol: auto
+  
+- name: MustafaBaqer
+  type: url
+  url: https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/refs/heads/main/subscriptions/mix-normal.txt
+  enabled: true
+  protocol: auto
+  
+- name: cbusifabcap
+  type: url
+  url: https://raw.githubusercontent.com/cbusifabcap/daily_free_vpn/refs/heads/main/Z.txt
+  enabled: true
+  protocol: auto
+  

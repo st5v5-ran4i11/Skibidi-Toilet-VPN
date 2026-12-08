@@ -1,0 +1,22 @@
+# Legacy generator settings are kept as a compatibility note.
+# The project no longer creates per-service subscriptions or a local URLTest.
+# LxBox/sing-box-lx performs runtime balancing.
+
+subscription:
+  file: "output/subscriptions/all.txt"
+  url: "http://192.168.0.124:8000/subscriptions/all.txt"
+
+# Suggested LxBox direction profile for a smaller Auto pool:
+# mode: round_robin
+# test_url: "https://www.gstatic.com/generate_204"
+# interval: "3m"
+# pool_size: 5
+# pool_tolerance_ms: 50
+# sticky: ["domain"]
+# interrupt_exist_connections: true
+#
+# For very large Auto lists (thousands of nodes), prefer the scalable profile:
+# interval: "15m"
+# pool_size: 3-5
+# pool_tolerance_ms: 0
+# sticky: ["process", "domain"]

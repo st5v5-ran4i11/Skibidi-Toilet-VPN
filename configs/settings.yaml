@@ -1,0 +1,42 @@
+app:
+    name: Skibidi_toilet_VPN
+    version: 6.0.0
+paths:
+    data: ./data
+    logs: ./logs
+    output: ./output
+network_mode: home
+run_share_server: true
+all_services:
+    discord: https://discord.com/api/v10/gateway
+    instagram: https://instagram.com
+    openai: https://chatgpt.com
+    telegram: https://telegram.org
+    youtube: https://www.youtube.com/generate_204
+fetcher:
+    timeout: 300
+    raw_path: ./data/cache
+    output_file: raw_dump.txt
+home_profile:
+    parser_workers: 5
+    fetcher_workers: 7
+    tcp_workers: 1500
+    tcp_timeout_ms: 2000
+    deep_nodes_parallel: 45
+    deep_timeout_sec: 10
+    max_output_limit: 1500
+    stable_output_limit: 1500
+    enabled_services:
+        - telegram
+        - youtube
+mobile_profile:
+    parser_workers: 5
+    fetcher_workers: 10
+    tcp_workers: 1000
+    tcp_timeout_ms: 3000
+    deep_nodes_parallel: 40
+    deep_timeout_sec: 20
+    max_output_limit: 1500
+    stable_output_limit: 1500
+    enabled_services:
+        - telegram

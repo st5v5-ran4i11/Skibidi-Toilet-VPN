@@ -1,0 +1,1 @@
+{"inbounds":[{"listen":"127.0.0.1","listen_port":64346,"tag":"mixed-in","type":"mixed"}],"log":{"level":"error","timestamp":false},"outbounds":[{"password":"6e3b4240-38f9-4321-9b3c-bc669a34b848","server":"141.94.76.177","server_port":443,"tag":"proxy","tls":{"enabled":true},"type":"trojan"},{"tag":"direct","type":"direct"}],"route":{"auto_detect_interface":true,"final":"proxy"}}

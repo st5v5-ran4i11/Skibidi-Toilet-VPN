@@ -1,0 +1,1 @@
+{"inbounds":[{"listen":"127.0.0.1","listen_port":58591,"tag":"mixed-in","type":"mixed"}],"log":{"level":"error","timestamp":false},"outbounds":[{"method":"aes-256-gcm","password":"FoOiGlkAA9yPEGP","server":"15.204.246.132","server_port":7307,"tag":"proxy","type":"shadowsocks"},{"tag":"direct","type":"direct"}],"route":{"auto_detect_interface":true,"final":"proxy"}}

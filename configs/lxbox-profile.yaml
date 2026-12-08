@@ -1,0 +1,54 @@
+# Reference profile for LxBox / sing-box-lx.
+# This file is documentation for the Android client; LxBox itself is configured in its UI.
+
+subscription:
+  url: "http://192.168.0.124:8000/subscriptions/all.txt"
+
+proxy:
+  mixed_port: 2080
+
+dns:
+  remote_doh: "https://dns.google/dns-query"
+  direct_doh: "https://223.5.5.5/dns-query"
+
+routing:
+  final: "AUTO"
+  direct_private_ip: true
+
+# Aggressive profile for a modest Auto pool.
+auto_aggressive:
+  mode: "round_robin"
+  test_url: "https://www.gstatic.com/generate_204"
+  interval: "3m"
+  pool_size: 5
+  pool_tolerance_ms: 50
+  sticky:
+    - "domain"
+  interrupt_exist_connections: true
+  passive_check: true
+
+# Scalable profile for thousands of subscription nodes.
+# pool_tolerance=0 avoids testing the whole list on every interval.
+auto_large_pool:
+  mode: "round_robin"
+  test_url: "https://www.gstatic.com/generate_204"
+  interval: "15m"
+  pool_size: 5
+  pool_tolerance_ms: 0
+  sticky:
+    - "process"
+    - "domain"
+  interrupt_exist_connections: true
+  passive_check: true
+
+# If the goal is to observe the same domain rotating between slots, disable sticky assignment.
+auto_rotation_test:
+  mode: "round_robin"
+  test_url: "https://www.gstatic.com/generate_204"
+  interval: "15m"
+  pool_size: 5
+  pool_tolerance_ms: 0
+  sticky:
+    - "none"
+  interrupt_exist_connections: true
+  passive_check: true

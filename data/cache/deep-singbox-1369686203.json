@@ -1,0 +1,1 @@
+{"inbounds":[{"listen":"127.0.0.1","listen_port":59877,"tag":"mixed-in","type":"mixed"}],"log":{"level":"error","timestamp":false},"outbounds":[{"server":"31.77.8.97","server_port":110,"tag":"proxy","type":"vmess","uuid":"8e9687fc-a3a7-414a-8676-8e2136797cfe"},{"tag":"direct","type":"direct"}],"route":{"auto_detect_interface":true,"final":"proxy"}}
